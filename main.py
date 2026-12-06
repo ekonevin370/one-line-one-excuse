@@ -6,10 +6,12 @@ to /output/entry.txt.
 
 import os
 
-LINE = (
-    "We're delaying the launch to polish the day-one patch, because the "
-    "game you pre-ordered is currently just the trailer with a loading screen."
+SETUP = "We're delaying the launch to polish the day-one patch, because "
+PUNCHLINE = (
+    "the game you pre-ordered is currently just the trailer "
+    "with a loading screen."
 )
+LINE = SETUP + PUNCHLINE
 
 
 def main() -> None:
